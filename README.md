@@ -65,6 +65,7 @@ APIs specifically designed for AI agents to browse the web — no low-level code
 - [@anchorbrowser/mcp](https://www.npmjs.com/package/@anchorbrowser/mcp) - Official AnchorBrowser MCP server. Gives Claude and other AI assistants cloud browser access with stealth and auth handling.
 - [Playwright MCP](https://github.com/microsoft/playwright-mcp) - Microsoft's official MCP server using Playwright.
 - [Puppeteer MCP](https://github.com/modelcontextprotocol/servers/tree/main/src/puppeteer) - Puppeteer-based MCP server for local browser automation.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Anti-Detection & Stealth
 
